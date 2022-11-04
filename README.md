@@ -12,4 +12,4 @@
     - 가위바위보 게임
     - 포인트가 없는 경우, 게임 진행불가
 ```
-![appView](./assets/rock_scissors_paper.png)
+![appView](./assets/12345.png)
