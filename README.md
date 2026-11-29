@@ -73,11 +73,12 @@ bool beats(Hand other) => (index - other.index) % 3 == 1;
 fvm flutter pub get
 fvm flutter run
 fvm flutter test
+fvm dart run flutter_launcher_icons   # 앱 아이콘을 바꿨을 때만
 ```
 
 ## 출처
 
-- 손 그림: [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) — MIT 라이선스
+- 손 그림·앱 아이콘: [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) — MIT 라이선스
 - 글꼴: [Pretendard](https://github.com/orioncactus/pretendard) — SIL 오픈 폰트 라이선스
 
 두 라이선스 원문은 앱 안 "오픈소스 라이선스" 화면에서 볼 수 있습니다.
