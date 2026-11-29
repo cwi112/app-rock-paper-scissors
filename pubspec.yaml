@@ -1,27 +1,31 @@
 name: rock_scissors_paper
-description: A new Flutter project.
-
+description: 포인트를 걸고 컴퓨터와 겨루는 가위바위보 게임.
 publish_to: 'none'
 
-version: 1.0.0+1
+version: 2.0.0+2
 
 environment:
-  sdk: '>=2.18.2 <3.0.0'
-
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
     sdk: flutter
-  cupertino_icons: ^1.0.2
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-  flutter_lints: ^2.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
   assets:
-    - assets/
-
+    - assets/images/
+    - assets/fonts/OFL-Pretendard.txt
+    - assets/licenses/
+  fonts:
+    - family: Pretendard
+      fonts:
+        - asset: assets/fonts/Pretendard-Regular.otf
+        - asset: assets/fonts/Pretendard-Bold.otf
+          weight: 700
